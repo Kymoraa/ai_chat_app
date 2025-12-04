@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "616966511188",
+    "project_id": "ai-chat-app-c129e",
+    "storage_bucket": "ai-chat-app-c129e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616966511188:android:69f4ce253f34e833222bc1",
+        "android_client_info": {
+          "package_name": "com.flutter.ai_chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAunqYvlS5NM9pOL_x0WzRgfvEODYZuKhY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
